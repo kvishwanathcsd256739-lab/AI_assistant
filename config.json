@@ -1,0 +1,40 @@
+{
+    "assistant_name": "Jarvis",
+    "wake_word": "jarvis",
+
+    "applications": {
+        "chrome": {
+            "name": "Google Chrome",
+            "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+        },
+        "vscode": {
+            "name": "Visual Studio Code",
+            "path": "V:\\study\\Microsoft VS Code\\Code.exe"
+        },
+        "spotify": {
+            "name": "Spotify",
+            "path": "C:\\Users\\klmur\\AppData\\Local\\Microsoft\\WindowsApps\\Spotify.exe"
+        },
+        "brave": {
+            "name": "Brave Browser",
+            "path": "C:\\Users\\klmur\\AppData\\Local\\BraveSoftware\\Brave-Browser\\Application\\brave.exe"
+        },
+        "notepad": {
+            "name": "Notepad",
+            "path": "C:\\Windows\\System32\\notepad.exe"
+        },
+        "calculator": {
+            "name": "Calculator",
+            "path": "calc.exe"
+        },
+        "explorer": {
+            "name": "File Explorer",
+            "path": "explorer.exe"
+        }
+    },
+
+    "voice_settings": {
+        "rate": 175,
+        "volume": 1.0
+    }
+}
